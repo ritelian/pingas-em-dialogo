@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171d25">
+  <meta name="description" content="Uma pintura a duas vozes, por Rita Martins. Deixa uma marca: a máquina responde e a memória do encontro ganha corpo. Obra interativa em p5.js para a AF3 — Imagens que lembram.">
+  <title>Pingas em diálogo — Corpo de um encontro | Rita Martins</title>
+  <link rel="icon" href="simbolo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="identity" href="#obra" aria-label="Pingas em diálogo — voltar à obra">
+      <img src="simbolo.svg" alt="" width="34" height="34">
+      <span>Pingas em diálogo<small>Rita Martins · Arte generativa</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#obra" data-view="obra" aria-current="page">A obra</a>
+      <a href="#sobre" data-view="sobre">Sobre a obra</a>
+      <a href="#codigo" data-view="codigo">Código</a>
+    </nav>
+    <span class="edition">AF3 <span>Imagens que lembram</span></span>
+  </header>
+  <main id="obra" class="artwork" aria-label="Obra interativa">
+    <iframe id="art-frame" src="obra.html" title="Corpo de um encontro — pintura interativa de Rita Martins" allow="fullscreen" tabindex="0"></iframe>
+    <noscript><div class="no-script">Ativa JavaScript para pintar. Podes consultar a <a href="LEIA_ME.txt">documentação</a> e <a href="sketch.js">o código</a>.</div></noscript>
+  </main>
+  <footer class="site-footer"><span>Uma pintura a duas vozes.</span><span>O gesto fica. A memória continua.</span><span>Rita Martins <span aria-hidden="true">/</span> 2026</span></footer>
+
+  <dialog id="documentation" aria-labelledby="panel-title">
+    <div class="panel-header">
+      <div class="panel-tabs" role="group" aria-label="Documentação">
+        <button type="button" data-panel="sobre" aria-pressed="true">Sobre a obra</button>
+        <button type="button" data-panel="codigo" aria-pressed="false">Código</button>
+      </div>
+      <button type="button" id="close-panel" class="close-button" aria-label="Fechar documentação e voltar à composição">Fechar <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="panel-scroll" id="panel-scroll">
+      <p class="session-note">A tua composição fica em pausa enquanto lês. Continua quando voltares à obra.</p>
+      <article id="about-content">
+        <p class="eyebrow">Pingas em diálogo · Rita Martins</p>
+        <h1 id="panel-title">Corpo de um encontro</h1>
+        <p class="lead">Uma marca da mão.<br>Uma resposta da máquina.<br>Um encontro que permanece.</p>
+        <div class="intro-grid">
+          <p>Esta pintura constrói-se na relação entre quem desenha e um sistema generativo. Cada gesto ganha corpo numa pincelada tridimensional e recebe uma resposta finita, influenciada pelo que aconteceu antes. Depois, pequenos ecos prolongam o encontro, devagar, atrás das marcas principais.</p>
+          <blockquote>«Lembra-se da marca deixada pela mão e da resposta que essa marca despertou.»<br><br>«Enquanto as pinceladas conservam o encontro, pequenos ecos prolongam a sua memória.»</blockquote>
+        </div>
+        <section aria-labelledby="voices-title">
+          <h2 id="voices-title">Duas vozes, um mesmo espaço</h2>
+          <div class="voices">
+            <div><span class="colour-line warm"></span><h3>Tu escolhes o calor.</h3><p>Solar, Coral ou Terra. A paleta escolhida acompanha as próximas pinceladas; cada gesto anterior conserva as suas cores.</p></div>
+            <div><span class="colour-line cool"></span><h3>A máquina escolhe o frio.</h3><p>Maré, Crepúsculo ou Glaciar, escolhidas por pincelada. A resposta acompanha e transforma o gesto, sem o substituir.</p></div>
+          </div>
+        </section>
+        <section aria-labelledby="controls-title">
+          <h2 id="controls-title">Como experimentar</h2>
+          <dl class="control-list">
+            <div><dt>Pintar</dt><dd>Mantém o rato premido e arrasta, ou desliza um dedo no quadro. Ao largares, a máquina responde.</dd></div>
+            <div><dt>Rodar</dt><dd>Escolhe Rodar e arrasta para observar o volume. Usa a roda ou o trackpad para aproximar ou afastar.</dd></div>
+            <div><dt>Ver exemplo</dt><dd>Mostra seis gestos simulados, identificados no ecrã. Inicia uma composição nova. Podes parar o exemplo ou tocar no quadro para tomar a vez.</dd></div>
+            <div><dt>Guardar PNG</dt><dd>Guarda a aparência da composição, com as cores, a textura e a tipografia.</dd></div>
+            <div><dt>Opções</dt><dd>Escolhe Suave, Expressivo ou Vibrante; pausa; liga ou desliga a continuação suave; troca a imagem de memória ou exporta OBJ. O OBJ conserva o volume, sem cor, textura ou tipografia.</dd></div>
+            <div><dt>Recomeçar</dt><dd>Limpa a sessão. Guarda primeiro o que quiseres conservar.</dd></div>
+          </dl>
+          <p class="shortcuts"><kbd>Espaço</kbd> Pausar / continuar <kbd>V</kbd> Pintar / rodar <kbd>S</kbd> Guardar PNG</p>
+          <p class="small-note">Os atalhos funcionam com o foco no quadro. A memória pertence à sessão aberta: recarregar ou fechar a página começa uma nova composição.</p>
+        </section>
+        <section aria-labelledby="memory-title">
+          <p class="eyebrow">AF3 — Imagens que lembram</p>
+          <h2 id="memory-title">De que se lembra esta imagem?</h2>
+          <div class="requirement"><h3>Memória em arrays</h3><p>Os arrays <code>points</code>, <code>links</code>, <code>_pairs</code> e <code>_memory</code> guardam posições, ligações e gestos anteriores. A resposta seguinte incorpora pequenas influências do historial. Conservam-se até 24 pares humano/máquina; só o início de um novo par, acima desse limite, retira o mais antigo. Esperar não apaga a pintura. A memória de amostras conserva os últimos 12 gestos.</p></div>
+          <div class="requirement bitmap-row"><div><h3>Bitmap externo e seleção por posição</h3><p><code>loadImage('memoria.png')</code> carrega uma imagem de um ensaio anterior deste protótipo. A sua luminosidade é amostrada por posição em <code>sampleBitmapTone()</code>, influenciando discretamente o relevo e a cor das pinceladas. A imagem participa na matéria do encontro.</p><p class="small-note">Este bitmap foi gerado pela execução do protótipo; não é uma fotografia nem uma captura da AF2. Podes substituí-lo por um PNG ou JPEG em Opções. A troca afeta apenas a sessão aberta.</p></div><figure><a href="memoria.png" target="_blank" rel="noopener"><img src="memoria.png" loading="lazy" alt="Imagem de memória: composição de um ensaio anterior do protótipo"></a><figcaption>memoria.png · bitmap de origem</figcaption></figure></div>
+          <div class="requirement"><h3>Tipografia dentro da composição</h3><p>Duas frases em Georgia itálico identificam as vozes, junto à origem das pinceladas: «deixo uma marca» para o humano; «respondo ao gesto» ou «recordo o teu gesto» para a máquina. Existe apenas uma frase por voz. As palavras integram a imagem e acompanham a rotação da pintura.</p></div>
+          <div class="requirement"><h3>Continuação autónoma suave</h3><p>A seleção por posição e o decaimento dos ecos dão forma à memória. Até quatro ecos, mais estreitos e translúcidos, surgem atrás das pinceladas permanentes e desvanecem em até 20 segundos. O primeiro começa cerca de três segundos após a resposta; os seguintes chegam a intervalos de cinco a sete segundos. Não começam novos ecos durante um gesto humano.</p><p>Desligar Continuação suave impede novos ecos; os existentes terminam e desvanecem. Pausar congela a evolução. A relação com a memória é uma interpretação artística; o programa não deteta emoções nem é um modelo neurocientífico.</p></div>
+        </section>
+        <section aria-labelledby="records-title">
+          <h2 id="records-title">Vestígios de uma execução</h2>
+          <p>Dois momentos do exemplo controlado com gestos simulados, incluídos na versão aprovada. Cada nova interação constrói o seu próprio encontro.</p>
+          <div class="gallery">
+            <figure><a href="execucao_01.png" target="_blank" rel="noopener"><img src="execucao_01.png" loading="lazy" alt="Pinceladas quentes e frias em diálogo durante a execução controlada"></a><figcaption>O encontro construído por seis gestos simulados.</figcaption></figure>
+            <figure><a href="execucao_02.png" target="_blank" rel="noopener"><img src="execucao_02.png" loading="lazy" alt="A mesma composição num momento posterior com continuação autónoma suave"></a><figcaption>Um momento posterior de continuação autónoma.</figcaption></figure>
+          </div>
+          <a class="text-link" href="continuacao_suave.gif" target="_blank" rel="noopener">Ver registo animado da continuação suave</a>
+        </section>
+        <section aria-labelledby="references-title">
+          <h2 id="references-title">Referências e aproximações</h2>
+          <ul class="references">
+            <li><a href="https://www.davidrokeby.com/mirrorsintro.html" target="_blank" rel="noopener">Rokeby, D. (1995). <em>Transforming mirrors: Subjectivity and control in interactive media.</em></a><span>In S. Penny (Ed.), Critical issues in electronic media. SUNY Press. Relação entre gesto, resposta e controlo na experiência interativa.</span></li>
+            <li><a href="https://doi.org/10.1162/LEON_a_00533" target="_blank" rel="noopener">McCormack, J., Bown, O., Dorin, A., McCabe, J., Monro, G., &amp; Whitelaw, M. (2014). <em>Ten Questions Concerning Generative Computer Art.</em></a><span>Leonardo, 47(2), 135–141. Regras, autonomia e autoria na arte generativa.</span></li>
+            <li><a href="https://doi.org/10.1098/rstb.2007.2087" target="_blank" rel="noopener">Schacter, D. L., &amp; Addis, D. R. (2007). <em>The cognitive neuroscience of constructive memory: Remembering the past and imagining the future.</em></a><span>Philosophical Transactions of the Royal Society B, 362(1481), 773–786. Inspiração conceptual para a memória reconstrutiva.</span></li>
+            <li><a href="https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/" target="_blank" rel="noopener">MoMA (s.d.). <em>Vincent van Gogh, The Starry Night (1889).</em></a><span>Inspiração para a matéria, o ritmo e o contraste cromático das pinceladas.</span></li>
+          </ul>
+        </section>
+        <section class="authorship" aria-labelledby="authorship-title"><p class="eyebrow">Autoria e processo</p><h2 id="authorship-title">Rita Martins</h2><p>Conceito, interpretação artística, revisão da experiência e decisões finais.</p><h3>Declaração de apoio do ChatGPT</h3><p>Recorri ao ChatGPT para discutir o conceito, gerar e estruturar código e apoiar a depuração. A revisão da experiência, a interpretação artística e as decisões finais são da minha responsabilidade. A preparação deste website e a publicação no GitHub Pages tiveram também o apoio do ChatGPT através do Codex.</p></section>
+        <div class="document-downloads"><p>Para consultar ou guardar.</p><a href="LEIA_ME.txt" target="_blank" rel="noopener">Ler a documentação original</a><a href="Corpo_de_um_encontro_codigo.zip" download>Descarregar ZIP original · opcional</a></div>
+      </article>
+      <section id="code-content" hidden aria-labelledby="code-title">
+        <p class="eyebrow">O processo, à vista</p><h1 id="code-title">Código da obra</h1>
+        <p class="code-intro">O <code>sketch.js</code> da versão final aprovada, integral e sem alterações. p5.js 1.11.3, geometria tridimensional projetada em Canvas 2D. Tudo acontece no navegador.</p>
+        <div class="code-actions"><a class="button-link" href="sketch.js" download>Descarregar sketch.js</a><a class="button-link" href="https://github.com/ritelian/pingas-em-dialogo" target="_blank" rel="noopener">Ver no GitHub</a><button id="copy-code" type="button">Copiar código</button></div>
+        <div class="source-box"><div class="source-label"><span>sketch.js</span><span>JavaScript · p5.js</span></div><pre tabindex="0" aria-label="Código completo da obra"><code id="source-code">A carregar o código…</code></pre></div>
+        <p id="copy-status" class="small-note" role="status"></p>
+        <h2>Ficheiros e créditos</h2><p>O website carrega localmente a biblioteca p5.js incluída na versão aprovada e o bitmap externo. Não precisa de uma API, de contas de visitante ou de serviços de geração.</p>
+        <div class="file-list"><a href="memoria.png" target="_blank" rel="noopener"><code>memoria.png</code><span>Bitmap externo</span></a><a href="LEIA_ME.txt" target="_blank" rel="noopener"><code>LEIA_ME.txt</code><span>Documentação original</span></a><a href="TEXTO_PARA_FORUM.txt" target="_blank" rel="noopener"><code>TEXTO_PARA_FORUM.txt</code><span>Proposta original para o fórum</span></a><a href="p5_LICENSE.txt" target="_blank" rel="noopener"><code>p5_LICENSE.txt</code><span>Licença da biblioteca p5.js</span></a></div>
+        <p class="small-note">A licença da biblioteca aplica-se ao p5.js. A obra é de Rita Martins; não foi acrescentada uma licença de reutilização à obra.</p>
+        <div class="document-downloads"><a href="Corpo_de_um_encontro_codigo.zip" download>Descarregar ZIP original · opcional</a></div>
+      </section>
+    </div>
+    <div class="panel-footer"><span>A composição espera por ti.</span><button id="return-to-art" type="button">Voltar à obra</button></div>
+  </dialog>
+</body>
+</html>

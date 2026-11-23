@@ -1,0 +1,44 @@
+PROPOSTA PARA O FÓRUM — rever e preencher a ligação
+
+Caro Professor Pedro,
+Car@s colegas,
+
+Para a AF3, desenvolvi «Pingas em diálogo — Corpo de um encontro»: uma
+pintura de pinceladas tridimensionais que podemos rodar.
+
+Escolho uma paleta quente, Solar, Coral ou Terra; a máquina escolhe uma
+paleta fria, Maré, Crepúsculo ou Glaciar. As escolhas seguintes não recolorem
+as marcas anteriores.
+
+Cada gesto recebe uma resposta direta finita. Depois, a máquina continua
+devagar com pequenos ecos translúcidos, atrás das pinceladas permanentes.
+Existem até quatro ecos, que desaparecem e se renovam enquanto a continuação
+está ativa. Conservam-se até 24 pares de gestos; atingido esse limite,
+um novo gesto substitui o par mais antigo.
+
+Carreguei memoria.png com loadImage(): uma imagem gerada num ensaio anterior
+do protótipo. A seleção por posição usa a luminosidade para influenciar
+relevo e cor. Os arrays conservam estados passados e influenciam novas respostas.
+
+A tipografia identifica as vozes: «deixo uma marca», «respondo ao gesto»
+e «recordo o teu gesto», mantendo apenas uma frase por voz.
+
+Inspirei-me na matéria, no ritmo e no contraste cromático das pinceladas
+de Van Gogh, abordados pelo MoMA.
+
+De que se lembra esta imagem?
+«Lembra-se da marca deixada pela mão e da resposta que essa marca despertou.»
+«Enquanto as pinceladas conservam o encontro, pequenos ecos prolongam a sua memória.»
+
+Ligação: [INSERIR LIGAÇÃO DO SKETCH]
+Imagens: execucao_01.png e execucao_02.png — execução controlada com gestos simulados.
+
+Declaração de IA: Recorri ao ChatGPT para discutir o conceito, gerar e
+estruturar código e apoiar a depuração. A revisão e as decisões finais
+são da minha responsabilidade.
+
+Referências:
+Rokeby (1995): https://www.davidrokeby.com/mirrorsintro.html
+McCormack et al. (2014): https://doi.org/10.1162/LEON_a_00533
+Schacter e Addis (2007): https://doi.org/10.1098/rstb.2007.2087
+MoMA (s.d.): https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/

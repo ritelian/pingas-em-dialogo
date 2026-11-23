@@ -1,0 +1,26 @@
+/* Apenas apresentação dos controlos; pintura, paletas e geometria preservadas. */
+#encounter-ui header{top:30px;left:34px;right:34px;gap:26px}
+#encounter-ui .overline{font-size:12px;color:#646f75;letter-spacing:.18em}
+#encounter-ui h1{font-size:clamp(28px,3.7vw,46px);letter-spacing:-.045em}
+#encounter-ui .subtitle{font-size:14px;color:#636e73;margin-top:12px}
+#encounter-ui .legend{font-size:13px;color:#5a6972;gap:16px}
+#encounter-ui .palette-panel{max-width:420px;gap:14px}
+#encounter-ui .palette-label{font-size:12px;color:#6d6c65}
+#encounter-ui button,#encounter-ui select,#encounter-ui summary{font-size:14px;min-height:40px}
+#encounter-ui .palette-choice{font-size:13px;border:1px solid #cfc7b9;padding:8px 10px;min-height:36px;background:#faf7ef;color:#5e5e56}
+#encounter-ui .palette-choice[aria-pressed=true]{background:#fff8e9;color:#624321;border-color:#a88558;box-shadow:0 0 0 1px #a8855829}
+#encounter-ui .toolbar{bottom:24px;max-width:900px;background:#fcfaf3eb;border-color:#cfcac0;border-radius:13px;padding:12px 14px;box-shadow:0 10px 35px #37332616}
+#encounter-ui .help{font-size:12px;color:#66716f;line-height:1.6}
+#encounter-ui .status{font-size:12px;color:#5e6d73;max-width:62%}
+#encounter-ui .toast{font-size:12px;color:#7b5c32;max-width:42%}
+#encounter-ui .start-note{font-size:14px;color:#6d7b7f;line-height:1.9;width:350px}
+#encounter-ui .start-note strong{font-size:30px;color:#526d7c;margin-bottom:14px}
+#encounter-ui .options{width:264px;gap:7px;background:#fcfaf5}
+#encounter-ui .options label{font-size:14px;color:#5f6b70;gap:14px}
+#encounter-ui select{font-size:14px;max-width:134px;appearance:none;padding-right:28px;background:#eae8df url('chevron.svg') no-repeat right 10px center;background-size:10px}
+#encounter-ui input[type=checkbox]{width:18px;height:18px}
+#encounter-ui .demo-notice{font-size:12px;top:154px;color:#606b70}
+@media(max-width:900px){#encounter-ui header{left:24px;right:24px;top:25px}#encounter-ui h1{font-size:32px}#encounter-ui .subtitle{max-width:280px}#encounter-ui .palette-panel{max-width:340px}#encounter-ui .legend{font-size:12px;gap:10px}#encounter-ui .palette-label{display:none}#encounter-ui .palette-choice{font-size:12px;padding:7px 9px}#encounter-ui .toolbar{left:18px;right:18px}#encounter-ui button,#encounter-ui summary{padding:9px 11px}}
+@media(max-width:660px){#encounter-ui header{left:20px;right:20px;top:22px;display:block}#encounter-ui .overline{font-size:11px;margin-bottom:8px}#encounter-ui h1{font-size:29px}#encounter-ui .subtitle{display:none}#encounter-ui .palette-panel{margin-top:15px;gap:10px;max-width:100%;justify-items:start}#encounter-ui .legend{margin-top:0;font-size:12px}#encounter-ui .palette-choice{min-height:34px;font-size:12px;padding:6px 10px}#encounter-ui .toolbar{left:12px;right:12px;bottom:14px;padding:10px}#encounter-ui .controls{gap:8px}#encounter-ui .actions{gap:2px;flex-wrap:nowrap}#encounter-ui button,#encounter-ui summary{font-size:12px;padding:8px 9px;min-height:37px}#encounter-ui .help{font-size:11px}#encounter-ui .status{font-size:11px;max-width:100%;bottom:calc(100% + 10px)}#encounter-ui .toast{bottom:calc(100% + 34px);max-width:100%;font-size:11px;left:4px;right:auto;text-align:left}#encounter-ui .start-note{font-size:13px;top:52%}#encounter-ui .start-note strong{font-size:26px}#encounter-ui .options{width:250px}#encounter-ui .demo-notice{top:174px;font-size:11px}#encounter-ui .options button{font-size:14px}}
+@media(max-width:450px){#encounter-ui .toolbar .controls{justify-content:center}#encounter-ui .group.modes{margin-right:auto}#encounter-ui .actions{width:100%;justify-content:space-between}#encounter-ui .help{margin-top:7px}#encounter-ui .legend{gap:12px;font-size:11px}#encounter-ui .swatch{width:22px}#encounter-ui header{left:18px;right:18px}#encounter-ui h1{font-size:28px}#encounter-ui .start-note{top:51%;max-width:88%}#encounter-ui .help{font-size:11px}#encounter-ui .controls{gap:5px}}
+@media(max-height:550px) and (min-width:661px){#encounter-ui header{top:14px}#encounter-ui h1{font-size:28px}#encounter-ui .subtitle{display:none}#encounter-ui .toolbar{bottom:12px}#encounter-ui .help{display:none}#encounter-ui .start-note{top:50%}#encounter-ui .demo-notice{top:100px}}

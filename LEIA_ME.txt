@@ -1,0 +1,90 @@
+CORPO DE UM ENCONTRO
+Pingas em diálogo — proposta para a AF3 | Rita Martins | p5.js 1.11.3
+
+1. ABRIR E EXPERIMENTAR
+
+Descomprime o ZIP e abre Corpo_de_um_encontro.html no navegador, com JavaScript
+ativo. Funciona sem Internet e projeta geometria 3D em Canvas 2D, dispensando
+WebGL. Experimenta a fluidez no teu Mac.
+
+• Pintar: mantém o rato premido e arrasta; ao largares, a máquina responde.
+• Rodar: arrasta para observar; usa a roda/trackpad para aproximar ou afastar.
+• Ver exemplo: mostra seis gestos simulados, identificados no ecrã.
+  Para-os em Parar exemplo, Pintar/Rodar ou tocando no desenho.
+• Guardar PNG: guarda a aparência da composição.
+• Recomeçar: limpa a sessão; guarda primeiro o que quiseres conservar.
+
+Na parte superior escolhes Solar, Coral ou Terra. A máquina escolhe Maré,
+Crepúsculo ou Glaciar por pincelada. Cada percurso conserva a sua paleta;
+uma nova escolha só afeta marcas futuras.
+
+Em Opções escolhes Suave/Expressivo/Vibrante, pausas, trocas a Imagem de memória
+por PNG/JPEG ou exportas OBJ. O OBJ não inclui cor, textura ou tipografia.
+A imagem escolhida só altera a sessão aberta.
+
+Continuação suave começa ativa. Desmarcá-la impede novos ecos; os existentes
+terminam e desvanecem. Pausar congela a evolução.
+
+Atalhos: Espaço = pausa; V = Pintar/Rodar; S = guardar PNG.
+
+2. GESTO, RESPOSTA E MEMÓRIA
+
+Cada gesto recebe uma resposta direta finita, influenciada pelo historial.
+Depois, pequenos ecos autónomos continuam lentamente atrás das pinceladas
+permanentes. São mais estreitos e translúcidos: até quatro, desaparecendo
+em até 20 segundos, sem apagar as marcas originais.
+
+O primeiro começa cerca de três segundos depois da resposta; os seguintes
+iniciam-se a intervalos de cinco a sete segundos e desenham durante cerca
+de três. Durante um gesto humano, não começam novos ecos.
+
+Guardam-se até 24 pares humano/máquina. Começar o 25.º substitui apenas
+o par mais antigo; esperar não apaga a pintura. A memória pertence à sessão.
+
+Há duas frases no quadro, uma por voz: «deixo uma marca» para o humano;
+«respondo ao gesto» ou «recordo o teu gesto» para a máquina, conforme a ação.
+
+3. IMAGEM E EDIÇÃO NO P5.JS
+
+Em https://editor.p5js.org/, substitui index.html e sketch.js pelos ficheiros
+fornecidos. Envia também memoria.png: é indispensável para loadImage() carregar
+o bitmap externo. Guarda e copia a ligação.
+
+memoria.png regista um ensaio anterior deste protótipo, gerado pela execução
+do código; não é fotografia nem captura da AF2. Podes substituí-lo por um
+PNG teu com esse nome.
+
+A seleção por posição amostra a luminosidade do bitmap, influenciando relevo
+e cor. Os arrays conservam estados passados; a tipografia integra a composição.
+
+4. PREPARAR O FÓRUM
+
+Revê TEXTO_PARA_FORUM.txt e preenche a ligação. Junta uma ou duas capturas.
+execucao_01.png e execucao_02.png mostram gestos simulados e um momento posterior
+de continuação autónoma. Podes guardar capturas dos teus próprios gestos.
+
+5. REFERÊNCIAS
+
+Rokeby, D. (1995). Transforming mirrors: Subjectivity and control in interactive
+media. In S. Penny (Ed.), Critical issues in electronic media. SUNY Press.
+https://www.davidrokeby.com/mirrorsintro.html
+
+McCormack, J., Bown, O., Dorin, A., McCabe, J., Monro, G., & Whitelaw, M. (2014).
+Ten Questions Concerning Generative Computer Art. Leonardo, 47(2), 135–141.
+https://doi.org/10.1162/LEON_a_00533
+
+Schacter, D. L., & Addis, D. R. (2007). The cognitive neuroscience of constructive
+memory: Remembering the past and imagining the future. Philosophical Transactions
+of the Royal Society B, 362(1481), 773–786.
+https://doi.org/10.1098/rstb.2007.2087
+Inspiração conceptual, não um modelo neurocientífico.
+
+MoMA (s.d.). Vincent van Gogh, The Starry Night (1889).
+https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/
+Inspiração para matéria, ritmo e contraste cromático.
+
+6. DECLARAÇÃO DE IA — PROPOSTA A ADAPTAR
+
+«Recorri ao ChatGPT para discutir o conceito, gerar e estruturar código e
+apoiar a depuração. A revisão da experiência, a interpretação artística e
+as decisões finais são da minha responsabilidade.»
