@@ -48,7 +48,7 @@
         if(Math.abs(this.weights[name]-target)<0.00005) this.weights[name]=target;
         sum+=this.weights[name];
       }
-      for(const name of ELEMENTS) this.weights[name]/=sum;
+      for(const name of ELEMENTS) {this.weights[name]/=sum;}
       return this;
     }
     get state() {
@@ -95,9 +95,11 @@
       if(typeof OffscreenCanvas!=='undefined'&&(!this._surfaceCanvas||this._surfaceCanvas.width!==width||this._surfaceCanvas.height!==height))this._surfaceCanvas=new OffscreenCanvas(width,height);
       const surface=this._surfaceCanvas,paint=surface?surface.getContext('2d'):ctx;
       const vertices=[];
-      for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){
-        const u=i/nx,v=j/ny;
-        vertices.push({u,v,p:project(this.deform({x:(u-.5)*3.9,y:(v-.5)*2.65,z:center-.30}))});
+      for(let j=0;j<=ny;j++){
+        for(let i=0;i<=nx;i++){
+          const u=i/nx,v=j/ny;
+          vertices.push({u,v,p:project(this.deform({x:(u-.5)*3.9,y:(v-.5)*2.65,z:center-.30}))});
+        }
       }
       const triangle=(image,a,b,c,alpha)=>{
         if(!a.p||!b.p||!c.p)return;
@@ -121,9 +123,11 @@
         const image=this.images[name],weight=this.weights[name];
         if(!image||!image.width||weight<.005)continue;
         if(surface)paint.clearRect(0,0,width,height);
-        for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){
-          const a=vertices[j*(nx+1)+i],b=vertices[j*(nx+1)+i+1],c=vertices[(j+1)*(nx+1)+i+1],d=vertices[(j+1)*(nx+1)+i];
-          triangle(image,a,b,c,surface?1:.63*weight);triangle(image,a,c,d,surface?1:.63*weight);
+        for(let j=0;j<ny;j++){
+          for(let i=0;i<nx;i++){
+            const a=vertices[j*(nx+1)+i],b=vertices[j*(nx+1)+i+1],c=vertices[(j+1)*(nx+1)+i+1],d=vertices[(j+1)*(nx+1)+i];
+            triangle(image,a,b,c,surface?1:.63*weight);triangle(image,a,c,d,surface?1:.63*weight);
+          }
         }
         if(surface){ctx.save();ctx.globalAlpha=.63*weight;ctx.drawImage(surface,0,0);ctx.restore();}
       }
@@ -166,7 +170,7 @@
         }
         if(w.papel>0.01) {
           ctx.fillStyle=colour([93,77,57],0.06*w.papel);
-          for(let i=0;i<220;i++)ctx.fillRect(noise(i+1)*width,noise(i+431)*height,0.7,1);
+          for(let i=0;i<220;i++){ctx.fillRect(noise(i+1)*width,noise(i+431)*height,0.7,1);}
         }
         if(w.agua>0.01) {
           for(let row=-8;row<=8;row++) {
@@ -207,15 +211,17 @@
           }
         }
         if(w.gelo>0.01) {
-          for(let row=-4;row<=4;row++)for(let col=-5;col<=5;col++) {
-            const x=col*0.48+(row%2)*0.24,y=row*0.36,z=center-0.21+noise(row*33+col)*0.05;
-            const points=[{x,y,z},{x:x+0.48,y,z},{x:x+0.24,y:y+0.36,z}];
-            const projected=points.map(project);if(projected.some(p=>!p))continue;
-            const shimmer=0.65+0.35*Math.sin(t*0.25+row+col);
-            ctx.fillStyle=colour([232,250,255],0.045*w.gelo*shimmer);
-            ctx.beginPath();ctx.moveTo(projected[0].x,projected[0].y);
-            ctx.lineTo(projected[1].x,projected[1].y);ctx.lineTo(projected[2].x,projected[2].y);ctx.closePath();ctx.fill();
-            line([...points,points[0]],[108,160,193],0.11*w.gelo,0.8);
+          for(let row=-4;row<=4;row++){
+            for(let col=-5;col<=5;col++) {
+              const x=col*0.48+(row%2)*0.24,y=row*0.36,z=center-0.21+noise(row*33+col)*0.05;
+              const points=[{x,y,z},{x:x+0.48,y,z},{x:x+0.24,y:y+0.36,z}];
+              const projected=points.map(project);if(projected.some(p=>!p))continue;
+              const shimmer=0.65+0.35*Math.sin(t*0.25+row+col);
+              ctx.fillStyle=colour([232,250,255],0.045*w.gelo*shimmer);
+              ctx.beginPath();ctx.moveTo(projected[0].x,projected[0].y);
+              ctx.lineTo(projected[1].x,projected[1].y);ctx.lineTo(projected[2].x,projected[2].y);ctx.closePath();ctx.fill();
+              line([...points,points[0]],[108,160,193],0.11*w.gelo,0.8);
+            }
           }
         }
       } finally {ctx.restore();}

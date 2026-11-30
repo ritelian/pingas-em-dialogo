@@ -108,3 +108,6 @@ A biblioteca p5.js mantém a licença que a acompanha. O bitmap memoria.png
 provém de um ensaio anterior da obra. As imagens de água, vento, fogo,
 gelo e terra foram geradas com apoio de IA para esta superfície visual.
 
+COMPATIBILIDADE DO EDITOR
+
+Conserva a linha <!-- noprotect --> no index.html da pasta p5-editor; evita uma incompatibilidade do editor p5.js.
