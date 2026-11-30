@@ -1,34 +1,23 @@
+ASSUNTO: Projeto final — Corpo de um encontro — Rita Martins
+
 Caro Professor Pedro e caros colegas,
 
-Partilho a versão final de «Corpo de um encontro», que dá continuidade
-a «Pingas em diálogo».
+Partilho a versão final de «Corpo de um encontro», que dá continuidade a «Pingas em diálogo».
 
-Segui as sugestões do Professor: agora podemos rodar e continuar a pintar
-nessa posição, e a profundidade passa a mostrar a sucessão dos encontros.
-Experimentei também respostas inspiradas no contraponto musical:
-movimento contrário, cânone, aumentação e retrógrado.
+Quis criar uma pintura que se construísse entre o gesto de quem desenha e a resposta da máquina. Nesta versão, cada encontro acrescenta uma camada: de frente vemos a pintura; ao rodá-la, podemos observar a sucessão das marcas e continuar a pintar a partir de outra posição.
 
-Acrescentei a possibilidade de reencontrar uma marca anterior e fazê-la
-participar num novo encontro. Interessa-me essa passagem entre conservar
-o que aconteceu e voltar a dar-lhe outro lugar na pintura.
+Integrei as sugestões do Professor sobre a rotação, a profundidade e os contrapontos, experimentando movimento contrário, cânone, aumentação e retrógrado. Acrescentei também a possibilidade de reencontrar um gesto anterior e fazê-lo participar numa nova camada.
 
-Quis também que a própria tela participasse na pintura. Imagens de água,
-vento, fogo, gelo e terra tornam-se a superfície sobre a qual se pinta,
-acompanhando a rotação e transformando-se enquanto os gestos de origem
-se conservam. Estas imagens foram geradas com apoio de IA.
+Quis ainda que a própria tela participasse na criação. Imagens de água, vento, fogo, terra e gelo tornam-se a superfície sobre a qual se pinta, acompanhando a rotação e transformando a aparência das marcas. O gesto de origem conserva-se, mesmo quando a sua apresentação muda.
 
-Procurei deixar mais espaço à experiência e à interpretação de quem pinta.
-A explicação do funcionamento fica no relatório, centrada no modelo do
-encontro e na articulação com os módulos de desenho.
+A explicação artística e técnica fica no relatório, centrada no modelo do encontro e na sua relação com os módulos de desenho.
 
-Ligação para experimentar: https://ritelian.github.io/pingas-em-dialogo/#obra
-Ligação para o editor p5.js: https://editor.p5js.org/RitaEli/sketches/Ou8pwBVdS
+Declaração de utilização de IA: O conceito artístico e as ideias orientadoras deste projeto são da minha autoria e foram desenvolvidos ao longo das atividades do módulo. A evolução da obra incorporou também sugestões do Professor Pedro Pestana. Recorri ao ChatGPT/Codex para concretizar tecnicamente estas ideias, incluindo a geração e alteração de código, a depuração e a preparação de testes. A IA foi também utilizada na geração das imagens dos ambientes e no apoio à redação e revisão da documentação. A seleção das propostas e as decisões artísticas finais são da minha responsabilidade.
 
-Junto o código e o relatório na entrega.
-
-Declaração de uso de IA: Usei o ChatGPT/Codex na discussão de possibilidades,
-na geração e alteração de código, na procura de erros, na preparação de
-testes e na redação e revisão da documentação.
+Obra: https://ritelian.github.io/pingas-em-dialogo/#obra
+Editor p5.js: https://editor.p5js.org/RitaEli/sketches/Ou8pwBVdS
+Relatório: https://ritelian.github.io/pingas-em-dialogo/Relatorio_Corpo_de_um_encontro.pdf
+Código e recursos: https://ritelian.github.io/pingas-em-dialogo/Corpo_de_um_encontro_Projeto_Final.zip
 
 Obrigada pelo acompanhamento e pelas sugestões,
 Rita Martins

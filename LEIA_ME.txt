@@ -86,23 +86,28 @@ Foram aprovados 30 testes automáticos: 13 do modelo dos encontros,
 dois da conversão entre a vista e o espaço e 15 dos estados e do desenho do ambiente.
 No Chrome, em computador, foram verificados os cinco ambientes, a rotação,
 a pintura após rotação e a revisita. Foi confirmada a criação do ficheiro PNG.
-A demonstração guardada executou no editor p5.js público. A captura final
+A demonstração guardada foi testada no editor público do p5.js. A captura final
 mostra seis gestos simulados e um manual no Gelo. O uso em ecrãs móveis
 e a experiência com participantes ficam por avaliar.
 
 PARA ENTREGAR
 
-O enunciado pede o código, o relatório, o ZIP do projeto e a ligação
-para o editor p5.js. O texto proposto para o fórum fica em
-TEXTO_PARA_FORUM.txt. Confirma a ligação e experimenta a execução
-antes de partilhares a versão que queres apresentar.
+A atividade de entrega aceita apenas um ficheiro, com o máximo de 50 MB.
+Anexa Corpo_de_um_encontro_Projeto_Final.zip: inclui o relatório PDF,
+o código completo, as imagens e as instruções. A ligação do editor p5.js
+está no relatório e nestas instruções; inclui-a também na partilha do fórum.
+O texto proposto para o fórum fica em TEXTO_PARA_FORUM.txt.
 
 AUTORIA E APOIO
 
-O projeto dá continuidade às atividades de Rita Martins e incorpora
-as sugestões do Professor Pedro Pestana. Foi usado ChatGPT/Codex para
-discutir possibilidades, gerar e alterar código, procurar erros,
-preparar testes e rever a documentação. O relatório identifica esse apoio.
+O conceito artístico e as ideias orientadoras deste projeto são da minha
+autoria e foram desenvolvidos ao longo das atividades do módulo. A evolução
+da obra incorporou também sugestões do Professor Pedro Pestana. Recorri ao
+ChatGPT/Codex para concretizar tecnicamente estas ideias, incluindo a
+geração e alteração de código, a depuração e a preparação de testes. A IA
+foi também utilizada na geração das imagens dos ambientes e no apoio à
+redação e revisão da documentação. A seleção das propostas e as decisões
+artísticas finais são da minha responsabilidade.
 
 A biblioteca p5.js mantém a licença que a acompanha. O bitmap memoria.png
 provém de um ensaio anterior da obra. As imagens de água, vento, fogo,

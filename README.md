@@ -77,12 +77,12 @@ Foram aprovados **30 testes automáticos**: 13 do modelo dos encontros, dois da 
 node --test tests/*.test.cjs
 ```
 
-No Chrome, em computador, foram verificados os cinco ambientes, a rotação, a pintura após rotação e a revisita. A exportação PNG produziu um ficheiro e a demonstração guardada executou no editor p5.js público. A captura final mostra seis gestos simulados e mais um gesto manual no ambiente Gelo. O uso em ecrãs móveis e a experiência com participantes ficam por avaliar.
+No Chrome, em computador, foram verificados os cinco ambientes, a rotação, a pintura após rotação e a revisita. A exportação PNG produziu um ficheiro e a demonstração guardada foi testada no editor público do p5.js. A captura final mostra seis gestos simulados e mais um gesto manual no ambiente Gelo. O uso em ecrãs móveis e a experiência com participantes ficam por avaliar.
 
 ## Autoria e apoio
 
 O projeto dá continuidade às minhas propostas para as atividades do módulo. A relação entre o gesto humano e a resposta da máquina, o contraste das paletas e a permanência das marcas constituem o seu ponto de partida. O feedback do Professor Pedro Pestana levou a rever a rotação, a profundidade e os contrapontos.
 
-Usei ChatGPT e Codex para discutir possibilidades, gerar e alterar código, procurar erros, preparar testes e redigir e rever a documentação. Este apoio está declarado no relatório e integra o processo de desenvolvimento aqui apresentado.
+O conceito artístico e as ideias orientadoras deste projeto são da minha autoria e foram desenvolvidos ao longo das atividades do módulo. A evolução da obra incorporou também sugestões do Professor Pedro Pestana. Recorri ao ChatGPT/Codex para concretizar tecnicamente estas ideias, incluindo a geração e alteração de código, a depuração e a preparação de testes. A IA foi também utilizada na geração das imagens dos ambientes e no apoio à redação e revisão da documentação. A seleção das propostas e as decisões artísticas finais são da minha responsabilidade.
 
 As imagens dos ambientes foram geradas com apoio de IA para esta obra. O bitmap `memoria.png` provém de um ensaio anterior do protótipo. A biblioteca p5.js mantém a licença que a acompanha. Não foi acrescentada uma licença de reutilização à obra. As referências artísticas e bibliográficas constam do relatório.
