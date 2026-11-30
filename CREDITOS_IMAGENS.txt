@@ -1,0 +1,17 @@
+IMAGENS DE AMBIENTE — CORPO DE UM ENCONTRO
+Rita Martins, 2026
+
+As cinco imagens ambiente-agua.jpg, ambiente-vento.jpg, ambiente-fogo.jpg,
+ambiente-terra.jpg e ambiente-gelo.jpg foram geradas com a ferramenta de
+imagem da OpenAI através do Codex em 30 de novembro de 2026.
+Têm aparência fotográfica, mas não são fotografias captadas por uma câmara.
+
+Foram criadas para esta obra com uma zona central mais calma, onde a pintura
+possa permanecer legível. A seleção e a integração fazem parte do projeto.
+Os JPEG conservam as dimensões e a composição dos originais (1672 × 941),
+sem recorte ou redimensionamento, com compressão de qualidade 85.
+Os originais PNG permanecem no arquivo de geração, fora do pacote de entrega.
+Os pedidos completos de geração encontram-se em creditos.json.
+
+A animação e a deformação dos ambientes na obra são efeitos visuais reversíveis;
+não representam uma simulação física de fluidos, combustão ou cristalização.

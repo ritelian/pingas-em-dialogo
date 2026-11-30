@@ -1,29 +1,50 @@
 'use strict';
+
 const frame = document.getElementById('art-frame');
 const panel = document.getElementById('documentation');
 const scrollArea = document.getElementById('panel-scroll');
+const sourceSelect = document.getElementById('source-file');
+const sourceCache = new Map();
+const sourceFiles = new Set(Array.from(sourceSelect.options, option => option.value));
 let previousFocus = null;
 let sourceText = '';
-let sourceRequest = null;
+let sourceVersion = 0;
 let currentPanel = '';
 
 function sendToArtwork(action) {
   frame.contentWindow.postMessage({ type: 'encounter-site', action }, location.origin);
 }
 
-async function loadSource() {
-  if (sourceRequest) return sourceRequest;
-  sourceRequest = fetch('sketch.js').then(response => {
-    if (!response.ok) throw new Error('source');
-    return response.text();
-  }).then(text => {
+// A versão do pedido impede que um ficheiro anterior substitua a escolha mais recente.
+async function loadSource(file = sourceSelect.value) {
+  if (!sourceFiles.has(file)) return;
+  const version = ++sourceVersion;
+  const code = document.getElementById('source-code');
+  sourceText = '';
+  code.textContent = 'A carregar o código…';
+  code.setAttribute('aria-busy', 'true');
+  document.getElementById('source-name').textContent = file;
+  document.getElementById('download-source').href = file;
+  document.getElementById('copy-status').textContent = '';
+  try {
+    if (!sourceCache.has(file)) {
+      const request = fetch(file).then(response => {
+        if (!response.ok) throw new Error('Não foi possível abrir o ficheiro.');
+        return response.text();
+      });
+      sourceCache.set(file, request);
+    }
+    const text = await sourceCache.get(file);
+    if (version !== sourceVersion) return;
     sourceText = text;
-    document.getElementById('source-code').textContent = text;
-  }).catch(() => {
-    document.getElementById('source-code').textContent = 'O código não pôde ser carregado aqui. Usa «Descarregar sketch.js» para o consultar.';
-    sourceRequest = null;
-  });
-  return sourceRequest;
+    code.textContent = text;
+  } catch {
+    sourceCache.delete(file);
+    if (version !== sourceVersion) return;
+    code.textContent = 'Não foi possível mostrar este ficheiro. Podes guardá-lo em «Descarregar este ficheiro».';
+  } finally {
+    if (version === sourceVersion) code.setAttribute('aria-busy', 'false');
+  }
 }
 
 function displayView(view) {
@@ -91,15 +112,19 @@ window.addEventListener('message', event => {
   if (event.source !== frame.contentWindow || event.origin !== location.origin) return;
   if (event.data?.type === 'encounter-ready' && panel.open) sendToArtwork('pause-for-documentation');
 });
+sourceSelect.addEventListener('change', () => loadSource());
 document.getElementById('copy-code').addEventListener('click', async () => {
-  await loadSource();
+  if (!sourceText) await loadSource();
   const status = document.getElementById('copy-status');
-  if (!sourceText) { status.textContent = 'Usa «Descarregar sketch.js» para guardar o código.'; return; }
+  if (!sourceText) {
+    status.textContent = 'Usa «Descarregar este ficheiro» para guardar o código.';
+    return;
+  }
   try {
     await navigator.clipboard.writeText(sourceText);
     status.textContent = 'Código copiado.';
   } catch {
-    status.textContent = 'Usa «Descarregar sketch.js» para guardar o código, ou seleciona o texto acima.';
+    status.textContent = 'Podes selecionar o texto acima ou usar «Descarregar este ficheiro».';
   }
 });
 displayView(location.hash.slice(1));

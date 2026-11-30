@@ -1,44 +1,34 @@
-PROPOSTA PARA O FÓRUM — rever e preencher a ligação
+Caro Professor Pedro e caros colegas,
 
-Caro Professor Pedro,
-Car@s colegas,
+Partilho a versão final de «Corpo de um encontro», que dá continuidade
+a «Pingas em diálogo».
 
-Para a AF3, desenvolvi «Pingas em diálogo — Corpo de um encontro»: uma
-pintura de pinceladas tridimensionais que podemos rodar.
+Segui as sugestões do Professor: agora podemos rodar e continuar a pintar
+nessa posição, e a profundidade passa a mostrar a sucessão dos encontros.
+Experimentei também respostas inspiradas no contraponto musical:
+movimento contrário, cânone, aumentação e retrógrado.
 
-Escolho uma paleta quente, Solar, Coral ou Terra; a máquina escolhe uma
-paleta fria, Maré, Crepúsculo ou Glaciar. As escolhas seguintes não recolorem
-as marcas anteriores.
+Acrescentei a possibilidade de reencontrar uma marca anterior e fazê-la
+participar num novo encontro. Interessa-me essa passagem entre conservar
+o que aconteceu e voltar a dar-lhe outro lugar na pintura.
 
-Cada gesto recebe uma resposta direta finita. Depois, a máquina continua
-devagar com pequenos ecos translúcidos, atrás das pinceladas permanentes.
-Existem até quatro ecos, que desaparecem e se renovam enquanto a continuação
-está ativa. Conservam-se até 24 pares de gestos; atingido esse limite,
-um novo gesto substitui o par mais antigo.
+Quis também que a própria tela participasse na pintura. Imagens de água,
+vento, fogo, gelo e terra tornam-se a superfície sobre a qual se pinta,
+acompanhando a rotação e transformando-se enquanto os gestos de origem
+se conservam. Estas imagens foram geradas com apoio de IA.
 
-Carreguei memoria.png com loadImage(): uma imagem gerada num ensaio anterior
-do protótipo. A seleção por posição usa a luminosidade para influenciar
-relevo e cor. Os arrays conservam estados passados e influenciam novas respostas.
+Procurei deixar mais espaço à experiência e à interpretação de quem pinta.
+A explicação do funcionamento fica no relatório, centrada no modelo do
+encontro e na articulação com os módulos de desenho.
 
-A tipografia identifica as vozes: «deixo uma marca», «respondo ao gesto»
-e «recordo o teu gesto», mantendo apenas uma frase por voz.
+Ligação para experimentar: https://ritelian.github.io/pingas-em-dialogo/#obra
+Ligação para o editor p5.js: https://editor.p5js.org/RitaEli/sketches/Ou8pwBVdS
 
-Inspirei-me na matéria, no ritmo e no contraste cromático das pinceladas
-de Van Gogh, abordados pelo MoMA.
+Junto o código e o relatório na entrega.
 
-De que se lembra esta imagem?
-«Lembra-se da marca deixada pela mão e da resposta que essa marca despertou.»
-«Enquanto as pinceladas conservam o encontro, pequenos ecos prolongam a sua memória.»
+Declaração de uso de IA: Usei o ChatGPT/Codex na discussão de possibilidades,
+na geração e alteração de código, na procura de erros, na preparação de
+testes e na redação e revisão da documentação.
 
-Ligação: [INSERIR LIGAÇÃO DO SKETCH]
-Imagens: execucao_01.png e execucao_02.png — execução controlada com gestos simulados.
-
-Declaração de IA: Recorri ao ChatGPT para discutir o conceito, gerar e
-estruturar código e apoiar a depuração. A revisão e as decisões finais
-são da minha responsabilidade.
-
-Referências:
-Rokeby (1995): https://www.davidrokeby.com/mirrorsintro.html
-McCormack et al. (2014): https://doi.org/10.1162/LEON_a_00533
-Schacter e Addis (2007): https://doi.org/10.1098/rstb.2007.2087
-MoMA (s.d.): https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/
+Obrigada pelo acompanhamento e pelas sugestões,
+Rita Martins

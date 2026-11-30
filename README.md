@@ -1,54 +1,88 @@
-# Pingas em diálogo — Corpo de um encontro
+# Corpo de um encontro
 
-Obra interativa de Rita Martins para a AF3 — Imagens que lembram.
+**Pingas em diálogo · Rita Martins**  
+Projeto final de Programação Criativa e Arte Generativa, 2026
 
-Uma pintura de pinceladas tridimensionais, com paletas quentes escolhidas pelo humano, paletas frias escolhidas pela máquina e continuação autónoma suave. O gesto fica; pequenos ecos prolongam a sua memória.
+Quis criar uma pintura que se construísse entre o gesto de quem participa e uma resposta da máquina. A mão deixa uma marca quente; a máquina responde com cores frias. Cada encontro ocupa uma camada. Ao rodar a composição, podemos observar a ordem pela qual estas marcas chegaram e continuar a pintar a partir de outra vista.
 
-## Website
+A memória está nas marcas que permanecem e na possibilidade de regressar a um gesto anterior. Reencontrá-lo cria outra camada: o gesto de origem conserva-se, mas dá lugar a uma nova resposta.
 
-A página de entrada apresenta a obra. «Sobre a obra» e «Código» abrem documentação na mesma página, sem recarregar o quadro. A evolução fica em pausa enquanto a documentação está aberta e retoma o estado anterior ao fechar. A composição pertence à sessão: recarregar ou fechar o navegador começa uma nova sessão.
+## Experimentar
 
-O `sketch.js`, `memoria.png`, `LEIA_ME.txt` e `TEXTO_PARA_FORUM.txt` mantêm os ficheiros aprovados sem alterações. O ZIP original é uma descarga opcional. A biblioteca p5.js 1.11.3 foi extraída do HTML autónomo fornecido e é carregada localmente, com a sua licença. Não há API nem dependências de CDN.
+[Abre a obra](https://ritelian.github.io/pingas-em-dialogo/#obra) ou [a versão guardada no editor p5.js](https://editor.p5js.org/RitaEli/sketches/Ou8pwBVdS).
 
-## Controlos
+- Em **Pintar**, escolhe uma paleta e arrasta sobre o quadro. Ao largar, espera pela resposta.
+- Em **Rodar**, arrasta para observar a pintura de outra posição. Volta a Pintar para continuar a partir dessa vista.
+- Em **Opções**, experimenta os contrapontos: movimento contrário, cânone, aumentação e retrógrado. Podes também deixar a escolha à máquina.
+- Em **Reencontrar**, escolhe um gesto anterior. O novo encontro conserva uma ligação à sua origem.
+- Em **Ambiente**, experimenta Papel, Água, Vento, Fogo, Gelo e Terra. O modo Automático percorre estes estados a cada três novos gestos. Esperar não faz avançar a sequência.
+- **Ver exemplo** usa seis gestos simulados para apresentar o funcionamento da obra.
 
-- **Pintar:** premir e arrastar; ao largar, a máquina responde.
-- **Rodar:** arrastar; roda/trackpad para aproximar ou afastar.
-- **Paletas:** Solar, Coral e Terra. A máquina escolhe Maré, Crepúsculo ou Glaciar por pincelada.
-- **Ver exemplo:** começa uma nova composição com seis gestos simulados.
-- **Guardar PNG:** conserva a imagem com cor, textura e tipografia.
-- **Opções:** gesto, continuação suave, pausa, bitmap de memória e exportação OBJ.
-- **Recomeçar:** limpa a sessão.
-- **Atalhos no quadro:** Espaço pausa; V alterna Pintar/Rodar; S guarda PNG.
+Quis que a própria tela participasse na pintura. As imagens de ambiente tornam-se a superfície sobre a qual se pinta e acompanham a rotação do espaço. As mudanças são graduais e podem ondular ou deformar essa superfície e a apresentação das marcas, preservando os seus dados de origem. O gesto em curso conserva a posição e a aparência para acompanhar o cursor. Voltar ao Papel permite observar a pintura sem a alteração ambiental. As imagens de água, vento, fogo, gelo e terra foram geradas com apoio de IA e estão na raiz da pasta, nos cinco ficheiros `ambiente-*.jpg`. Os créditos e os registos de geração estão em `assets/ambiente/`. São imagens estáticas; o código produz a deformação ao longo do tempo. Funcionam como interpretações visuais destes elementos.
 
-## AF3
+A pintura conserva até 24 pares de gestos. Esperar não os apaga. Quando chega um novo par acima deste limite, sai o mais antigo. Se esse par for a origem da revisita, mantém-se e sai o seguinte. Os pequenos ecos autónomos são temporários e ficam separados das marcas principais.
 
-- **Arrays:** `points`, `links`, `_pairs` e `_memory` conservam estados passados. Até 24 pares de gestos; só novos gestos retiram os pares mais antigos. As amostras dos últimos 12 gestos influenciam as respostas.
-- **Bitmap externo:** `memoria.png`, carregado com `loadImage()`. A luminosidade é selecionada por posição e influencia relevo e cor. Regista um ensaio anterior do protótipo, não uma fotografia nem uma captura da AF2.
-- **Tipografia:** «deixo uma marca», «respondo ao gesto» e «recordo o teu gesto» integram o quadro, com uma frase por voz, em Georgia itálico.
-- **Memória visual:** seleção por posição e decaimento dos ecos; as marcas principais permanecem. Até quatro ecos, visíveis durante até 20 segundos.
-- **Registos:** `execucao_01.png` e `execucao_02.png` são capturas aprovadas de uma execução controlada com gestos simulados. `continuacao_suave.gif` documenta a continuação.
+## Guardar
 
-«Lembra-se da marca deixada pela mão e da resposta que essa marca despertou.»
-«Enquanto as pinceladas conservam o encontro, pequenos ecos prolongam a sua memória.»
+**Guardar PNG** conserva a aparência do quadro no momento, incluindo o ambiente escolhido. **Exportar escultura · OBJ** conserva a geometria de base, sem as deformações ambientais, a cor, o bitmap ou as palavras.
 
-## Publicar no GitHub Pages
+A composição pertence à sessão do navegador. Recarregar a página começa uma nova sessão; guardar uma imagem ou um OBJ não permite retomar a interação anterior.
 
-Este projeto é um website estático. Publicar os ficheiros deste diretório na raiz do ramo `main`. Em **Settings → Pages**, selecionar **Deploy from a branch**, **main** e **/(root)**. O ficheiro `.nojekyll` dispensa o processamento Jekyll. Todos os caminhos são relativos, compatíveis com a publicação dentro de um repositório.
+## Abrir no computador
 
-Para experimentar localmente, servir este diretório com um servidor HTTP local e abrir o endereço apresentado. Abrir `index.html` diretamente como ficheiro local pode impedir o carregamento do bitmap e do código, devido às regras do navegador. O ZIP original inclui o HTML autónomo fornecido para uso offline.
+Mantém os ficheiros juntos e com os seus nomes. Para carregar o bitmap e o código, abre a pasta através de um servidor local. Se tiveres Python 3 instalado, abre o Terminal nesta pasta e escreve:
 
-## Referências
+```sh
+python3 -m http.server 8000
+```
 
-- Rokeby, D. (1995). *Transforming mirrors: Subjectivity and control in interactive media.* In S. Penny (Ed.), Critical issues in electronic media. SUNY Press. https://www.davidrokeby.com/mirrorsintro.html
-- McCormack, J., Bown, O., Dorin, A., McCabe, J., Monro, G., & Whitelaw, M. (2014). *Ten Questions Concerning Generative Computer Art.* Leonardo, 47(2), 135–141. https://doi.org/10.1162/LEON_a_00533
-- Schacter, D. L., & Addis, D. R. (2007). *The cognitive neuroscience of constructive memory: Remembering the past and imagining the future.* Philosophical Transactions of the Royal Society B, 362(1481), 773–786. https://doi.org/10.1098/rstb.2007.2087 — inspiração conceptual, não um modelo neurocientífico.
-- MoMA (s.d.). *Vincent van Gogh, The Starry Night (1889).* https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/ — matéria, ritmo e contraste cromático.
+Depois abre [http://localhost:8000](http://localhost:8000) no navegador. A biblioteca p5.js e o bitmap estão incluídos no projeto.
 
-## Autoria e apoio de IA
+## Abrir no editor p5.js
 
-Conceito, interpretação artística e decisões finais: **Rita Martins**.
+1. Cria um sketch em [editor.p5js.org](https://editor.p5js.org/).
+2. Usa os ficheiros preparados na pasta `p5-editor`.
+3. Substitui `index.html` e `sketch.js` pelos dessa pasta e adiciona `memoria.png` e os cinco ficheiros `ambiente-*.jpg` na mesma pasta do código. Inclui também os restantes ficheiros fornecidos, conservando os seus nomes.
+4. Executa e guarda o sketch para obter a ligação de partilha.
 
-Recorri ao ChatGPT para discutir o conceito, gerar e estruturar código e apoiar a depuração. A revisão da experiência, a interpretação artística e as decisões finais são da minha responsabilidade. A preparação deste website e a publicação no GitHub Pages tiveram também o apoio do ChatGPT através do Codex.
+O `sketch.js` preparado para o editor reúne os módulos num único ficheiro. A versão da pasta principal mantém-nos separados para facilitar a leitura do programa e do relatório.
 
-A licença `p5_LICENSE.txt` aplica-se à biblioteca p5.js. Não foi acrescentada uma licença de reutilização à obra.
+**Ligação do sketch guardado:** [Corpo de um encontro no editor p5.js](https://editor.p5js.org/RitaEli/sketches/Ou8pwBVdS).
+
+## Organização
+
+| Ficheiro | O que faz |
+| --- | --- |
+| `encounter-model.js` | Guarda os encontros e prepara as respostas, os ecos e as revisitas. |
+| `view-space.js` | Relaciona a posição do cursor com o espaço da pintura. |
+| `environment.js` | Calcula os estados do ambiente e as suas transformações visuais. |
+| `paint-geometry.js` | Constrói o volume, a cor e o relevo das pinceladas. |
+| `image-memory.js` | Organiza as palavras associadas às duas vozes. |
+| `paint-demo.js` | Prepara os seis gestos simulados da demonstração. |
+| `sketch.js` | Liga o modelo ao p5.js, aos controlos, ao desenho e às exportações. |
+| `index.html`, `site.css`, `site.js`, `obra-site.js` | Apresentam a obra e a documentação. |
+| `memoria.png` | Bitmap produzido num ensaio anterior do protótipo. |
+| `ambiente-*.jpg` | Cinco imagens na raiz, geradas com apoio de IA para a superfície da pintura. |
+| `assets/ambiente/` | Créditos, prompts e metadados das imagens de ambiente. |
+| `p5.min.js`, `p5_LICENSE.txt` | Biblioteca p5.js e respetiva licença. |
+| `tests/` | Verificações automáticas do modelo, da vista e do ambiente. |
+
+O relatório explica a proposta artística, as alterações feitas a partir do feedback do Professor Pedro Pestana e o funcionamento do programa. O núcleo `EncounterModel` é explicado com mais detalhe; os restantes ficheiros são apresentados pelos seus papéis na obra.
+
+## Verificação
+
+Foram aprovados **30 testes automáticos**: 13 do modelo dos encontros, dois da conversão entre a vista e o espaço e 15 dos estados e do desenho do ambiente. Para os executar, com Node.js instalado:
+
+```sh
+node --test tests/*.test.cjs
+```
+
+No Chrome, em computador, foram verificados os cinco ambientes, a rotação, a pintura após rotação e a revisita. A exportação PNG produziu um ficheiro e a demonstração guardada executou no editor p5.js público. A captura final mostra seis gestos simulados e mais um gesto manual no ambiente Gelo. O uso em ecrãs móveis e a experiência com participantes ficam por avaliar.
+
+## Autoria e apoio
+
+O projeto dá continuidade às minhas propostas para as atividades do módulo. A relação entre o gesto humano e a resposta da máquina, o contraste das paletas e a permanência das marcas constituem o seu ponto de partida. O feedback do Professor Pedro Pestana levou a rever a rotação, a profundidade e os contrapontos.
+
+Usei ChatGPT e Codex para discutir possibilidades, gerar e alterar código, procurar erros, preparar testes e redigir e rever a documentação. Este apoio está declarado no relatório e integra o processo de desenvolvimento aqui apresentado.
+
+As imagens dos ambientes foram geradas com apoio de IA para esta obra. O bitmap `memoria.png` provém de um ensaio anterior do protótipo. A biblioteca p5.js mantém a licença que a acompanha. Não foi acrescentada uma licença de reutilização à obra. As referências artísticas e bibliográficas constam do relatório.

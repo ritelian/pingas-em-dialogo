@@ -6,3 +6,14 @@ dialog{padding:0;border:1px solid #d7dce0;border-radius:14px;width:min(980px,cal
 @media(max-width:800px){.edition{display:none}.site-header{padding:0 22px;gap:16px}.site-header nav a{padding:9px 13px}.site-footer>span:nth-child(2){display:none}.artwork{margin:12px 12px 0}.panel-scroll{padding:0 30px 28px}.intro-grid{gap:26px}.site-footer{padding:0 22px}}
 @media(max-width:540px){.site-header{height:116px;display:grid;grid-template-columns:1fr;padding:14px 18px 12px;gap:12px}.identity{font-size:.95rem}.identity img{width:28px;height:28px}.identity small{font-size:.73rem;margin-top:2px}.site-header nav{justify-self:start;padding:3px;gap:3px}.site-header nav a{font-size:.82rem;padding:7px 16px}.artwork{margin:8px 8px 0}.site-footer{height:36px;padding:0 16px;font-size:.69rem}.site-footer>span:first-child{max-width:55%}dialog{width:calc(100% - 16px);height:calc(100dvh - 24px);border-radius:10px}.panel-header{padding:12px;gap:8px}.panel-header button{font-size:.8rem;padding:9px 11px}.close-button span{margin-left:5px}.panel-scroll{padding:0 22px 24px}.session-note{margin:20px 0 28px;font-size:.76rem}.intro-grid,.voices,.gallery,.bitmap-row{grid-template-columns:1fr;gap:22px}.bitmap-row figure{max-width:260px}.intro-grid blockquote{margin-top:0}.lead{font-size:1.5rem}h2{font-size:1.6rem}.control-list>div{grid-template-columns:1fr;gap:4px}.control-list dd{font-size:.94rem}.file-list a{flex-direction:column;gap:6px}.file-list code{align-self:start}.panel-footer{padding:12px 16px}.panel-footer span{font-size:.8rem}.panel-footer button{font-size:.8rem;padding:10px 13px}.source-box pre{max-height:45dvh}article section{margin-top:32px;padding-top:26px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* A documentação fica disponível sem ocupar o espaço da pintura. */
+.about-prose{max-width:720px}.about-prose p{font-size:1.04rem;line-height:1.85}
+.reading-details{border-top:1px solid #20304026;margin-top:36px;padding-top:24px}
+.reading-details summary{cursor:pointer;font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;color:#354b5d;padding:8px 0}
+.reading-details .references{margin-top:20px}
+.source-picker{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 16px}
+.source-picker label{font-size:.86rem;font-weight:600;color:#48545f}
+.source-picker select{font:inherit;font-size:.88rem;color:#2d4b64;background:#fff;border:1px solid #bbc6cd;border-radius:6px;max-width:100%;padding:11px 38px 11px 12px;min-height:44px}
+.source-picker select:focus-visible,.reading-details summary:focus-visible{outline:2px solid #537d9a;outline-offset:4px}
+@media(max-width:540px){.source-picker{display:grid;gap:8px}.source-picker select{width:100%;font-size:.81rem}.about-prose p{font-size:1rem}.code-actions{margin-top:18px}}

@@ -1,4 +1,4 @@
-/* Integração do website. O sketch.js aprovado mantém-se integral. */
+/* A documentação abre sem apagar a composição nem alterar o estado de pausa. */
 'use strict';
 (() => {
   let documentationOpen = false;
@@ -19,7 +19,7 @@
   window.addEventListener('load', () => {
     const style = document.createElement('link');
     style.rel = 'stylesheet';
-    style.href = 'obra-site.css';
+    style.href = 'obra-site.css?v=20261130-final';
     document.head.appendChild(style);
     window.parent.postMessage({ type: 'encounter-ready' }, location.origin);
   });
